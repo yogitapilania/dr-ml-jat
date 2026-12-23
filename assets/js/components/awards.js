@@ -16,8 +16,10 @@ export function initAwards(content) {
 }
 
 function makeHonour(item) {
+  // The arrow keeps the last word company, so it never stands alone on a line.
+  const [, start, last] = item.title.match(/^(.*?)(\S+)$/);
   const title = item.url
-    ? el('a', { href: item.url, target: '_blank', rel: 'noopener' }, item.title, icon('arrow', 12))
+    ? el('a', { href: item.url, target: '_blank', rel: 'noopener' }, start, el('span', {}, last, icon('arrow', 12)))
     : item.title;
   return el('li', { class: 'honour' },
     el('h3', { class: 'honour__title' }, title),

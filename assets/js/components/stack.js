@@ -3,7 +3,7 @@ import { el, onSwipe, reducedMotion } from './util.js';
 const WAIT = 5000; // time on each paper
 const MOVE = 1000; // time for the front sheet to go round to the back
 
-const pose = (n) => `translate(${n * 21}px, ${n * -13}px) perspective(900px) rotateY(-10deg) rotateX(3deg) rotate(${n * 0.7}deg)`;
+const pose = (n) => `translate(calc(${n} * var(--step-x)), calc(${n} * var(--step-y))) perspective(900px) rotateY(-10deg) rotateX(3deg) rotate(${n * 0.7}deg)`;
 const ASIDE = 'translate(82%, -2%) perspective(900px) rotateY(-18deg) rotateX(3deg) rotate(7deg)';
 
 // A stack of papers. The front sheet slides aside and goes to the back; the words on the left follow it.

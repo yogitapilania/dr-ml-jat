@@ -10,7 +10,7 @@
       "small": "assets/img/hero/bikaner-1000.webp",
       "width": 1920, "height": 912,
       "alt": "Dr. Mangi Lal Jat in discussion with scientists during a field visit at Bikaner",
-      "focus": "100% 10%", "focusPhone": "80% 0%"
+      "focus": "100% 10%", "focusTablet": "72% 0%", "focusPhone": "80% 0%"
     },
     {
       "title": "International Agronomy Award 2026, ASA–⁠CSSA–⁠SSSA",

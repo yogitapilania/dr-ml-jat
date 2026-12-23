@@ -1,18 +1,18 @@
 // Starts whatever parts the open page has. Content comes from content/*.json.
 // Raise the ?v= numbers here and in index.html together after changing a script.
-import { initHeader } from './components/header.js?v=11';
-import { initHero } from './components/hero.js?v=11';
-import { initAbout } from './components/about.js?v=11';
-import { initLeadership } from './components/leadership.js?v=11';
-import { initResearch } from './components/research.js?v=11';
-import { initAwards } from './components/awards.js?v=11';
-import { initMedia } from './components/media.js?v=11';
-import { initEngagements } from './components/engagements.js?v=11';
-import { initArchive } from './components/archive.js?v=11';
-import { initBlog } from './components/blog.js?v=11';
-import { initContact } from './components/contact.js?v=11';
-import { initTimeline } from './components/timeline.js?v=11';
-import { initReveal } from './components/reveal.js?v=11';
+import { initHeader } from './components/header.js?v=12';
+import { initHero } from './components/hero.js?v=12';
+import { initAbout } from './components/about.js?v=12';
+import { initLeadership } from './components/leadership.js?v=12';
+import { initResearch } from './components/research.js?v=12';
+import { initAwards } from './components/awards.js?v=12';
+import { initMedia } from './components/media.js?v=12';
+import { initEngagements } from './components/engagements.js?v=12';
+import { initArchive } from './components/archive.js?v=12';
+import { initBlog } from './components/blog.js?v=12';
+import { initContact } from './components/contact.js?v=12';
+import { initTimeline } from './components/timeline.js?v=12';
+import { initReveal } from './components/reveal.js?v=12';
 import { loadContent } from './components/util.js';
 
 initHeader();
