@@ -1,0 +1,14 @@
+{
+  "contributions": [
+    { "figure": "15 million", "unit": "hectares", "title": "Precision land levelling", "text": "One of India’s early systematic research programmes, begun with his team in 2001–02. Laser levelling is now used on about 15 million hectares, with 20–40% water-saving potential." },
+    { "figure": "3 million", "unit": "hectares", "title": "Conservation agriculture", "text": "Two decades of research on zero tillage, residue retention and diversified rotations, contributing to adoption on about 3 million hectares in India." },
+    { "figure": "26 m to 4 m", "unit": "groundwater depth", "title": "Regenerative drylands", "text": "More than twenty community-led learning landscapes. The Bundelkhand programme he led won ICRISAT the UNDP–Mahatma Award for Biodiversity Conservation in 2023." }
+  ],
+  "publications": [
+    { "year": 2019, "kind": "Book", "title": "Sustainable Management of Soil and Environment", "venue": "Springer, co-editor", "url": "https://link.springer.com/book/10.1007/978-981-13-8832-3" },
+    { "year": 2017, "kind": "Review", "title": "Burning issues of paddy residue management in north-west states of India", "venue": "Renewable and Sustainable Energy Reviews", "url": "https://doi.org/10.1016/j.rser.2017.08.057" },
+    { "year": 2015, "kind": "Article", "title": "Development and evaluation of the Turbo Happy Seeder for sowing wheat into heavy rice residues in NW India", "venue": "Field Crops Research", "url": "https://doi.org/10.1016/j.fcr.2015.07.025" },
+    { "year": 2014, "kind": "Article", "title": "Limited potential of no-till agriculture for climate change mitigation", "venue": "Nature Climate Change", "url": "https://doi.org/10.1038/nclimate2292" },
+    { "year": 2009, "kind": "Article", "title": "Evaluation of precision land leveling and double zero-till systems in the rice–wheat rotation", "venue": "Soil and Tillage Research", "url": "https://doi.org/10.1016/j.still.2009.06.003" }
+  ]
+}

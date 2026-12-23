@@ -1,0 +1,38 @@
+{
+  "note": "Slides after the opening name slide, which is written in index.html. Each photograph fills the slide. 'focus' is its CSS object-position, with 'focusTablet' and 'focusPhone' for smaller screens. The words sit on the left, so use photographs where he stands on the right.",
+  "slides": [
+    {
+      "title": "Reimagining India’s Agri-⁠Food Systems for Viksit Bharat 2047",
+      "cta": "Read Now",
+      "url": "https://naas.org.in/News/NN26012026.pdf",
+      "label": "Read Dr. Jat’s column in NAAS News (PDF)",
+      "image": "assets/img/hero/bikaner-1920.webp",
+      "small": "assets/img/hero/bikaner-1000.webp",
+      "width": 1920, "height": 912,
+      "alt": "Dr. Mangi Lal Jat in discussion with scientists during a field visit at Bikaner",
+      "focus": "100% 10%", "focusPhone": "80% 0%"
+    },
+    {
+      "title": "International Agronomy Award 2026, ASA–⁠CSSA–⁠SSSA",
+      "cta": "Read More",
+      "url": "https://www.sciencesocieties.org/publications/csa-news/2026/august/2026-award-and-fellows",
+      "label": "Read the 2026 award announcement in CSA News",
+      "image": "assets/img/hero/office-1500.webp",
+      "small": "assets/img/hero/office-900.webp",
+      "width": 1500, "height": 1028,
+      "alt": "Dr. Mangi Lal Jat at his desk in his office",
+      "focus": "50% 10%", "focusTablet": "20% 0%", "focusPhone": "60% 0%"
+    },
+    {
+      "title": "In the wheat fields of Karnal, reviewing the season’s crop",
+      "cta": "Read Now",
+      "url": "https://www.newsonair.gov.in/icar-reviews-the-prevailing-wheat-crop-scenario-during-a-field-interaction",
+      "label": "Read the News On AIR report on the wheat crop review",
+      "image": "assets/img/hero/karnal-1880.webp",
+      "small": "assets/img/hero/karnal-1000.webp",
+      "width": 1880, "height": 958,
+      "alt": "Dr. Mangi Lal Jat examining wheat ears with scientists in a field",
+      "focus": "100% 40%", "focusPhone": "86% 0%"
+    }
+  ]
+}

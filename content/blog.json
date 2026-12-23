@@ -1,0 +1,117 @@
+{
+  "note": "The Blog section. 'articles' are his own signed pieces, newest first. 'press' and 'papers' hold only items that are not already in media.json or research.json.",
+  "articles": [
+    {
+      "date": "2026-10-22",
+      "title": "India’s agricultural research expands worldwide; ICAR’s global reach grows",
+      "text": "Signed article on the global expansion of Indian agricultural research and ICAR’s growing international reach.",
+      "source": "Aaj Tak",
+      "lang": "Hindi",
+      "url": "https://www.aajtak.in/business/news/story/india-agricultural-research-icar-global-expansion-ntcpsc-dskc-2677268-2026-10-22"
+    },
+    {
+      "date": "2026",
+      "title": "Atmanirbharta in Fertilizers: Two-Pronged Strategy for Nutrient Sovereignty",
+      "text": "“From the President’s Desk” column on self-reliance in fertilizers and nutrient sovereignty.",
+      "source": "NAAS News",
+      "url": "https://naas.org.in/News/NN26022026.pdf"
+    },
+    {
+      "date": "2026-01",
+      "title": "Reimagining India’s Agri-Food Systems for Viksit Bharat-2047",
+      "text": "“From the President’s Desk” column setting out a vision for India’s agri-food systems on the road to 2047.",
+      "source": "NAAS News, Vol. 26 No. 1",
+      "url": "https://naas.org.in/News/NN26012026.pdf"
+    },
+    {
+      "date": "2025-12",
+      "title": "New Year Message from Dr M. L. Jat, Secretary DARE & Director General ICAR",
+      "text": "Message to the ICAR fraternity at the start of 2026.",
+      "source": "ICAR",
+      "url": "https://www.icar.org.in/en/new-year-message-dr-ml-jat-secretary-dare-director-general-icar"
+    },
+    {
+      "date": "2023-09-09",
+      "title": "Building resilience towards a sustainable and secure future",
+      "text": "Opinion piece on climate resilience, the Sustainable Development Goals, the G20 MAHARISHI initiative and millets. Republished by ICRISAT.",
+      "source": "The Daily Pioneer",
+      "url": "https://pressroom.icrisat.org/building-resilience-towards-a-sustainable-and-secure-future"
+    }
+  ],
+  "press": [
+    {
+      "date": "2026-10-22",
+      "title": "Agricultural education must move beyond production-centric approach: ICAR chief",
+      "source": "DD News",
+      "url": "https://ddnews.gov.in/en/agricultural-education-must-move-beyond-production-centric-approach-icar-chief/"
+    },
+    {
+      "date": "2026-08",
+      "title": "2026 award and fellows",
+      "source": "CSA News (ASA–CSSA–SSSA)",
+      "url": "https://www.sciencesocieties.org/publications/csa-news/2026/august/2026-award-and-fellows"
+    },
+    {
+      "date": "2026-04-08",
+      "title": "ICAR reviews the prevailing wheat crop scenario during a field interaction",
+      "source": "News On AIR",
+      "url": "https://www.newsonair.gov.in/icar-reviews-the-prevailing-wheat-crop-scenario-during-a-field-interaction"
+    },
+    {
+      "date": "2025-04",
+      "title": "ML Jat named ICAR director general",
+      "source": "Business Standard",
+      "url": "https://www.magzter.com/stories/newspaper/Business-Standard/ML-JAT-NAMED-ICAR-DIRECTOR-GENERAL"
+    },
+    {
+      "date": "2025-04",
+      "title": "Mangi Lal Jat appointed DARE Secretary, ICAR DG",
+      "source": "Careers360",
+      "url": "https://news.careers360.com/mangi-lal-jat-appointed-dare-secretary-icar-dg"
+    },
+    {
+      "date": "2025-04",
+      "title": "Mangi Lal Jat: Pioneering a New Era in Agricultural Research",
+      "source": "Devdiscourse",
+      "url": "https://www.devdiscourse.com/article/headlines/3352690-mangi-lal-jat-pioneering-a-new-era-in-agricultural-research"
+    }
+  ],
+  "papers": [
+    {
+      "year": 2012,
+      "title": "Productivity and Sustainability of the Rice–Wheat Cropping System in the Indo-Gangetic Plains of the Indian subcontinent",
+      "source": "Advances in Agronomy",
+      "url": "https://doi.org/10.1016/b978-0-12-394278-4.00006-4"
+    },
+    {
+      "year": 2014,
+      "title": "Seven years of conservation agriculture in a rice–wheat rotation of Eastern Gangetic Plains of South Asia: Yield trends and economic profitability",
+      "source": "Field Crops Research",
+      "url": "https://doi.org/10.1016/j.fcr.2014.04.015"
+    },
+    {
+      "year": 2022,
+      "title": "Biological nitrogen fixation and prospects for ecological intensification in cereal-based cropping systems",
+      "source": "Field Crops Research",
+      "url": "https://doi.org/10.1016/j.fcr.2022.108541"
+    },
+    {
+      "year": 2010,
+      "title": "Evaluation of alternative tillage and crop establishment methods in a rice–wheat rotation in North Western IGP",
+      "source": "Field Crops Research",
+      "url": "https://doi.org/10.1016/j.fcr.2010.01.003"
+    },
+    {
+      "year": 2013,
+      "title": "Optimizing intensive cereal-based cropping systems addressing current and future drivers of agricultural change in the northwestern Indo-Gangetic Plains of India",
+      "source": "Agriculture Ecosystems & Environment",
+      "url": "https://doi.org/10.1016/j.agee.2013.06.002"
+    },
+    {
+      "year": 2013,
+      "title": "Precision nutrient management in conservation agriculture based wheat production of Northwest India: Profitability, nutrient use efficiency and environmental footprint",
+      "source": "Field Crops Research",
+      "url": "https://doi.org/10.1016/j.fcr.2013.09.001"
+    }
+  ]
+}

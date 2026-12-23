@@ -1,0 +1,5 @@
+{
+  "note": "Set 'endpoint' to a form service or your own server address that accepts a JSON POST, and the form sends there. While it is empty, the form opens the visitor's own email program with the message written out and addressed to 'email'.",
+  "endpoint": "",
+  "email": "dg.icar@nic.in"
+}

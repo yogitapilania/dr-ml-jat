@@ -1,0 +1,19 @@
+{
+  "note": "Genuine photographs only. Files are made by tools/build-images.py. 'focus' is the CSS object-position in the carousel; the full picture opens on click. The numbering and counter follow the number of entries.",
+  "photos": [
+    { "src": "assets/img/archive/press-briefing.webp", "w": 1298, "h": 900, "focus": "42% 30%", "caption": "Addressing the media", "alt": "Dr. Jat speaking at a press briefing with news-agency microphones" },
+    { "src": "assets/img/archive/tissue-culture.webp", "w": 1807, "h": 900, "focus": "64% 30%", "caption": "Tissue-culture laboratory, ICAR-CIAH, Bikaner, 28 January 2026", "alt": "Dr. Jat examining a tissue-culture jar with a scientist", "credit": "ICAR-CIAH" },
+    { "src": "assets/img/archive/official-meeting.webp", "w": 894, "h": 894, "focus": "58% 40%", "caption": "At an official meeting, Government of India", "alt": "Dr. Jat seated at an official meeting table" },
+    { "src": "assets/img/archive/handloom.webp", "w": 1278, "h": 852, "focus": "38% 40%", "caption": "With handloom weavers at an exhibition stall", "alt": "Dr. Jat examining a handloom with women weavers" },
+    { "src": "assets/img/archive/laboratory.webp", "w": 1348, "h": 900, "focus": "68% 30%", "caption": "Laboratory visit, ICAR-CIAH, Bikaner, 28 January 2026", "alt": "Dr. Jat in a Rajasthani safa examining laboratory cultures", "credit": "ICAR-CIAH" },
+    { "src": "assets/img/archive/podium.webp", "w": 700, "h": 700, "focus": "56% 30%", "caption": "Addressing an institutional gathering", "alt": "Dr. Jat speaking at a podium" },
+    { "src": "assets/img/archive/icrisat-portrait.webp", "w": 720, "h": 900, "focus": "50% 30%", "caption": "Portrait, ICRISAT", "alt": "Dr. Jat smiling, with trees behind him", "credit": "ICRISAT" },
+    { "src": "assets/img/archive/jobner.webp", "w": 1770, "h": 900, "focus": "92% 40%", "caption": "With Vice-Chancellor Dr. Balraj Singh, SKN Agriculture University, Jobner, 6 May 2025", "alt": "Dr. Jat in conversation with the Vice-Chancellor" },
+    { "src": "assets/img/archive/bikaner-scientists.webp", "w": 1612, "h": 722, "focus": "62% 35%", "caption": "With scientists and staff, ICAR-CIAH, Bikaner, 28 January 2026", "alt": "Dr. Jat with a group of scientists outdoors", "credit": "ICAR-CIAH" },
+    { "src": "assets/img/archive/maize-conference.webp", "w": 1350, "h": 900, "focus": "64% 30%", "caption": "Keynote, 1st International Maize Conference, Hyderabad, November 2026", "alt": "Dr. Jat delivering a keynote address at a podium", "credit": "Rural Voice" },
+    { "src": "assets/img/archive/karnal-platform.webp", "w": 1348, "h": 900, "focus": "45% 40%", "caption": "Conservation agriculture research platform, ICAR-CSSRI, Karnal, April 2026", "alt": "Dr. Jat speaking to officials and scientists in front of a conservation agriculture display", "credit": "The Tribune" },
+    { "src": "assets/img/archive/office.webp", "w": 1313, "h": 900, "focus": "62% 35%", "caption": "At his office, June 2025", "alt": "Dr. Jat seated at his office desk", "credit": "Rural Voice" },
+    { "src": "assets/img/archive/bikaner-field.webp", "w": 1895, "h": 900, "focus": "82% 30%", "caption": "Field inspection, ICAR-CIAH, Bikaner, 28 January 2026", "alt": "Dr. Jat listening to a scientist during a field inspection", "credit": "ICAR-CIAH" },
+    { "src": "assets/img/archive/ranchi.webp", "w": 1784, "h": 900, "focus": "68% 35%", "caption": "Planting a tree, ICAR-NISA, Ranchi, 10 September 2025", "alt": "Dr. Jat watering a sapling with colleagues", "credit": "ICAR" }
+  ]
+}
