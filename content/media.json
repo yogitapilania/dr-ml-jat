@@ -1,6 +1,6 @@
 {
   "note": "Shown in this order. 'category' must be one of the ids below. Leave out 'image' when no genuine photograph exists: the card then shows the publisher's name instead.",
-  "pageSize": 6,
+  "pageSize": 9,
   "categories": [
     { "id": "conferences", "label": "Conferences & Lectures" },
     { "id": "interviews", "label": "Interviews" },

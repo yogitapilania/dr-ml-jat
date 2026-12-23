@@ -21,7 +21,6 @@ export function initEngagements(content) {
 function build(kind, items) {
   const root = document.querySelector(`[data-engagements="${kind}"]`);
   const track = root.querySelector('[data-track]');
-  const dots = root.querySelector('[data-dots]');
   const nav = root.querySelector('[data-nav-arrows]');
   if (kind === 'past' && !items.length) { root.remove(); return; }
 
@@ -31,6 +30,9 @@ function build(kind, items) {
     track.append(el('div', { class: 'eng__empty' }, el('span', { text: items.length ? MORE : NONE })));
     if (items.length < 2) return;
   }
+
+  // media.html shows the whole list at once; the home page has arrows.
+  if (document.body.dataset.page !== 'home') { track.classList.add('is-list'); return; }
 
   const cards = [...track.children];
   const arrow = (label, name, step) => el('button', { class: 'eng__arrow', type: 'button', 'aria-label': label, onclick: () => go(page + step) }, icon(name, 14));
@@ -47,12 +49,9 @@ function build(kind, items) {
     cards.forEach((card, i) => { card.inert = i < first || i >= first + perView(); });
     prev.disabled = page === 0;
     next.disabled = page === pages() - 1;
-    [...dots.children].forEach((dot, i) => (i === page ? dot.setAttribute('aria-current', 'true') : dot.removeAttribute('aria-current')));
   };
   const layout = () => {
-    const several = pages() > 1;
-    nav.replaceChildren(...(several ? [prev, next] : []));
-    dots.replaceChildren(...(several ? Array.from({ length: pages() }, (_, i) => el('button', { type: 'button', 'aria-label': `Page ${i + 1} of ${pages()}`, onclick: () => go(i) })) : []));
+    nav.replaceChildren(...(pages() > 1 ? [prev, next] : []));
     go(0);
   };
   onSwipe(track, (step) => go(page + step));

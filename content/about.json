@@ -1,0 +1,56 @@
+{
+  "note": "The lists on about.html. The biography itself is in index.html.",
+  "areas": [
+    "Conservation agriculture and sustainable intensification of cereal-based systems",
+    "Precision land levelling, water productivity and efficient nutrient management",
+    "Crop residue management and science-based ways to reduce residue burning",
+    "Climate-smart agriculture, low-carbon villages and climate contingency planning",
+    "Regenerative landscapes for dryland resilience, biodiversity and secure livelihoods",
+    "Natural-resource intelligence, soil health and land-use planning",
+    "Agricultural education, human capital and capacity building",
+    "Technology transfer, commercialisation, agri-startups and global partnerships"
+  ],
+  "career": [
+    {
+      "years": "2025 – present",
+      "org": "Ministry of Agriculture & Farmers’ Welfare, Government of India",
+      "posts": [
+        { "role": "Secretary (DARE) and Director General (ICAR)", "when": "21 April 2025 – present", "text": "Leads national agricultural research, education and extension through ICAR and DARE." }
+      ]
+    },
+    {
+      "years": "2022 – 2025",
+      "org": "ICRISAT, Hyderabad",
+      "posts": [
+        { "role": "Deputy Director General–Research (a.i.) and Global Research Program Director", "when": "January – April 2025", "text": "Research leadership, partnerships, organisational strategy and management, and fund raising." },
+        { "role": "Director, Global Research Program", "when": "August 2022 – April 2025", "text": "Research leadership, partnerships, organisational strategy and management, and fund raising." }
+      ]
+    },
+    {
+      "years": "2009 – 2022",
+      "org": "CIMMYT, the International Maize and Wheat Improvement Center, Mexico",
+      "posts": [
+        { "role": "Regional Strategy Coordinator, Asia and North Africa", "when": "January 2019 – July 2022", "text": "Research management and leadership, partnerships and fund raising. Based in India." },
+        { "role": "South Asia Coordinator, CGIAR Program on Climate Change, Agriculture and Food Security (CCAFS), and Principal Researcher", "when": "July 2016 – December 2018", "text": "Research and its management, partnerships, capacity development and fund raising. Based in India." },
+        { "role": "South Asia Coordinator, CGIAR Program on Climate Change, Agriculture and Food Security (CCAFS), and Senior Researcher", "when": "August 2012 – June 2016", "text": "Research and its management, partnerships, capacity development and fund raising. Based in India." },
+        { "role": "Delivery Coordinator, Cereal Systems Initiative for South Asia (CSISA), and Senior Researcher", "when": "July 2011 – July 2012", "text": "Research coordination and delivery, partnerships and capacity development. Based in India." },
+        { "role": "Assistant Delivery Coordinator, Cereal Systems Initiative for South Asia (CSISA), and Senior Researcher", "when": "April 2010 – June 2011", "text": "Research coordination and delivery, partnerships and capacity development." },
+        { "role": "Hub Coordinator, Cereal Systems Initiative for South Asia (CSISA)", "when": "July 2009 – April 2010", "text": "CIMMYT–IRRI, New Delhi. Research, coordination, delivery and capacity development." }
+      ]
+    },
+    {
+      "years": "1998 – 2009",
+      "org": "Indian Council of Agricultural Research",
+      "posts": [
+        { "role": "Senior Scientist (Agronomy)", "when": "September 2007 – June 2009", "text": "Indian Institute of Maize Research, then the Directorate of Maize Research. Research, and coordination of the All India Coordinated Research Project on Maize (Agronomy)." },
+        { "role": "Scientist, Senior Scale (Agronomy)", "when": "September 2002 – September 2007", "text": "Indian Institute of Farming Systems Research, then the Project Directorate for Cropping Systems Research. Research." },
+        { "role": "Scientist (Agronomy)", "when": "September 1998 – September 2002", "text": "Indian Institute of Farming Systems Research, then the Project Directorate for Cropping Systems Research. Research." }
+      ]
+    }
+  ],
+  "education": [
+    { "year": 1999, "degree": "PhD, Agronomy", "org": "ICAR-Indian Agricultural Research Institute, New Delhi", "text": "First division (3.61/4.00)" },
+    { "year": 1996, "degree": "MSc (Ag), Agronomy", "org": "Rajasthan Agricultural University, Bikaner", "text": "First division (3.80/4.00)" },
+    { "year": 1993, "degree": "BSc (Ag) Hons, Agriculture", "org": "Rajasthan Agricultural University, Bikaner", "text": "First division (66.24%)" }
+  ]
+}

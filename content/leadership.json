@@ -1,0 +1,162 @@
+{
+  "note": "Results of ICAR and DARE since 21 April 2025, figures as of 2026. The home page shows 'figures' and the outcomes marked 'featured'; leadership.html shows everything. 'keys' are the numbers under an outcome: number first, then what it counts. Figures already in 'figures' are not repeated under the outcomes.",
+  "figures": [
+    ["2.20 crore", "farmers reached through ICAR outreach"],
+    ["1.77 lakh", "frontline demonstrations"],
+    ["644", "high-yielding, resilient crop varieties"],
+    ["43", "new biofortified varieties"],
+    ["1,804", "technology licensing agreements"],
+    ["448", "climate-resilient villages"]
+  ],
+  "groups": [
+    {
+      "title": "Science and crops",
+      "items": [
+        {
+          "title": "From science to impact",
+          "text": "A strong shift from research outputs to results that can be measured, through demonstrations and direct outreach to farmers.",
+          "keys": [["367", "field and horticultural crop varieties"], ["475", "technologies commercialised"], ["55", "patents"]]
+        },
+        {
+          "title": "Next-generation crop improvement",
+          "text": "Varieties that yield more, withstand the climate, carry better nutrition and respond well to inputs, supported by stronger speed-breeding facilities.",
+          "keys": [["2", "genome-edited rice varieties, the first in the world"]]
+        },
+        {
+          "title": "Science for the national missions",
+          "text": "ICAR’s work is aligned with the National Mission on High-Yielding Seeds, the Mission for Cotton Productivity, the second National Genebank and the National Plant Health Mission, with stronger programmes on oilseeds, pulses and millets."
+        },
+        {
+          "title": "Livestock, fisheries and machinery",
+          "text": "Indigenous vaccines and diagnostics, genomic tools for cattle and buffalo, advances in cloning and genome sequencing, and support for makhana and post-harvest systems.",
+          "keys": [["38", "fish breeding and seed technologies"], ["Over 30", "aquaculture innovations"], ["292", "farm machines and equipment"]]
+        }
+      ]
+    },
+    {
+      "title": "Soil, water and climate",
+      "items": [
+        {
+          "title": "Khet Bachao Abhiyan",
+          "text": "A national campaign for soil health, in response to farmers’ concerns about declining soils, excessive fertiliser use and rising costs. It promotes nutrient management suited to each site.",
+          "keys": [["728", "districts"], ["Nearly 1 crore", "farmers engaged"], ["About 5 crore", "people reached on social media"]],
+          "featured": true
+        },
+        {
+          "title": "Mission Zero Burning",
+          "text": "Demonstrations, training and communication led by Krishi Vigyan Kendras in Punjab contributed to a sharp fall in stubble burning, with savings in cultivation cost, nutrients and groundwater.",
+          "keys": [["93%", "reported decline in Punjab"], ["85%", "reported decline in the north-west"]],
+          "featured": true
+        },
+        {
+          "title": "Climate-resilient, low-carbon farming",
+          "text": "Beyond the climate-resilient villages, the work covers the ACASA digital atlas, natural farming, integrated farming systems, crop diversification and low-carbon villages.",
+          "keys": [["151", "risk-prone districts covered"], ["651", "district contingency plans updated"], ["150", "block-level plans"]]
+        },
+        {
+          "title": "Natural-resource intelligence",
+          "text": "A National Soil Spectral Library, a Land Resource Inventory and updated national mapping of land degradation support land-use planning, soil health, restoration and climate adaptation.",
+          "keys": [["Over 40,000", "soil spectra in the library"], ["Over 100 lakh", "hectares in the land inventory"]]
+        }
+      ]
+    },
+    {
+      "title": "Farmers and enterprise",
+      "items": [
+        {
+          "title": "Viksit Krishi Sankalp Abhiyan",
+          "text": "Agricultural extension, reoriented as a national movement that takes science to society, village by village.",
+          "keys": [["1,40,107", "villages"], ["Over 1.35 crore", "participants"], ["39.72 lakh", "of them farm women"]],
+          "featured": true
+        },
+        {
+          "title": "Technology and start-ups",
+          "text": "Public research turned into enterprises, and into technologies that farmers can use, through licensing, incubation and support for new companies.",
+          "keys": [["50", "agri-business incubation centres"], ["488", "entrepreneurs and start-ups supported"]]
+        }
+      ]
+    },
+    {
+      "title": "Institutions and education",
+      "items": [
+        {
+          "title": "Agricultural education",
+          "text": "Curricula aligned with the National Education Policy 2020, infrastructure support across 56 universities, and natural farming taught to more than 20,000 students every year.",
+          "keys": [["13", "undergraduate disciplines"], ["42%", "rise in student intake"], ["130", "experiential learning units strengthened"]]
+        },
+        {
+          "title": "Institutional reforms",
+          "text": "New policies on research data and communication, a gender strategy, and a unit for monitoring, evaluation, learning and impact assessment (MELIA). Decentralisation, scientist assessment and recruitment were strengthened, with a One Team–One Task approach to the main priorities.",
+          "keys": [["52", "big-ticket research and delivery priorities"]]
+        },
+        {
+          "title": "New platforms",
+          "text": "The ICAR-National Research Centre on Makhana at Darbhanga, the ICAR–ICMR SEHAT Mission, the BARP digital gateway, and ICAR-IIFSR as India’s BRICS Centre of Excellence on Natural Farming.",
+          "keys": [["319", "staff recruited directly in 2025⁠–⁠26"]]
+        }
+      ]
+    },
+    {
+      "title": "India in the world",
+      "items": [
+        {
+          "title": "International cooperation",
+          "text": "New agreements, the MAHARISHI initiative and a global conference focused on gender have strengthened ICAR’s place in international agricultural science.",
+          "keys": [["18", "collaborations"], ["10", "memoranda of understanding"], ["8", "work plans"]]
+        },
+        {
+          "title": "Global and national platforms",
+          "text": "Partnerships in Malaysia, Nepal and Australia, and with CGIAR centres, FAO, the World Bank, the Gates Foundation, ACIAR, JIRCAS/JICA and WSU. He has also contributed to the BRICS 2026 processes, ANRF, PM-STIAC, ESTIC 2025 and the national missions on seeds, cotton, plant health, clean planting material, natural farming and crop germplasm."
+        }
+      ]
+    }
+  ],
+  "policy": [
+    { "title": "Evidence for policy", "text": "Research that connects resource-conserving technologies with productivity, profit, natural resources and climate action, and carries them into policy." },
+    { "title": "Change in cereal systems", "text": "Large-scale change in intensive cereal farming through precision land levelling, zero tillage, residue retention, nutrient management and diversification." },
+    { "title": "From concept to field", "text": "Conservation agriculture and climate-smart agriculture turned from research concepts into systems for smallholders that are ready for the field, for policy and for investment." },
+    { "title": "Landscapes that bring people together", "text": "Regenerative landscape models that join water, soil, biodiversity, climate resilience, livelihoods and local institutions in vulnerable rainfed regions." },
+    { "title": "One whole system", "text": "At ICAR, a single approach across crops, horticulture, livestock, fisheries, engineering, natural resources, education, extension, technology transfer and international cooperation." }
+  ],
+  "roles": [
+    {
+      "title": "Governing boards",
+      "items": [
+        { "role": "President", "org": "National Academy of Agricultural Sciences, New Delhi", "when": "Since January 2026" },
+        { "role": "Vice Chair, Governing Board", "org": "International Crops Research Institute for the Semi-Arid Tropics (ICRISAT), Hyderabad" },
+        { "role": "Member, System Council", "org": "CGIAR, Montpellier, France" },
+        { "role": "Member, Governing Board", "org": "International Potato Center (CIP), Peru" }
+      ]
+    },
+    {
+      "title": "National committees",
+      "items": [
+        { "role": "National Advisory Committee on Climate Smart Agriculture", "org": "Member. Department of Science & Technology, Government of India" },
+        { "role": "Task Force on Climate Change and Sustainable Agriculture", "org": "Member. Federation of Indian Chambers of Commerce and Industry (FICCI), New Delhi" },
+        { "role": "Advisory Committee of Agricultural Sciences", "org": "Member. The Fertiliser Association of India, New Delhi", "when": "Since 2014" },
+        { "role": "Advisory Panel on Agricultural Sciences", "org": "Member. G. B. Pant University of Agriculture & Technology, Pantnagar" },
+        { "role": "2nd Green Revolution Task Force", "org": "Member. Indian Council of Agricultural Research" }
+      ]
+    },
+    {
+      "title": "ICAR institutes",
+      "items": [
+        { "role": "Research Advisory Committee", "org": "Member. ICAR-Indian Institute of Wheat and Barley Research", "when": "2023–25" },
+        { "role": "Research Advisory Committee", "org": "Member. ICAR-Indian Institute of Maize Research", "when": "2023–25" },
+        { "role": "Project Advisory and Monitoring Committee", "org": "Member. ICAR-All India Coordinated Research Project on Wheat and Barley", "when": "2023–25" },
+        { "role": "Quinquennial Review Team", "org": "Member. ICAR-Directorate of Rapeseed and Mustard Research", "when": "2015–17" },
+        { "role": "Research Advisory Committee", "org": "Member. ICAR-Directorate of Rapeseed and Mustard Research", "when": "2014–16" }
+      ]
+    },
+    {
+      "title": "World congresses and missions",
+      "items": [
+        { "role": "8th World Congress on Conservation Agriculture", "org": "Member, Science and Technical Program Committee. Bern, Switzerland", "when": "2021" },
+        { "role": "7th World Congress on Conservation Agriculture", "org": "Member, Science and Technical Program Committee. Rosario, Argentina", "when": "2017" },
+        { "role": "World Congress on Conservation Agriculture", "org": "Member, Scientific and Technical Committee" },
+        { "role": "12th Asian Maize Conference and Expert Consultation", "org": "Member, Technical Committee. Bangkok, Thailand, 31 October – 2 November; organised by APAARI, CIMMYT, FAO and DoA" },
+        { "role": "FAO mission to Bhutan", "org": "Developed the Action Plan on Conservation Agriculture for Bhutan, submitted to FAO and the Government of Bhutan", "when": "2009" }
+      ]
+    }
+  ]
+}

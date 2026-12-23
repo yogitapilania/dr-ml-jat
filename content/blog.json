@@ -1,5 +1,5 @@
 {
-  "note": "The Blog section. 'articles' are his own signed pieces, newest first. 'press' and 'papers' hold only items that are not already in media.json or research.json.",
+  "note": "The Blog. 'articles' are his own signed pieces, newest first: the home page shows the first three, blog.html all. 'press' is shown on blog.html and holds only reports that are not already in media.json.",
   "articles": [
     {
       "date": "2026-10-22",
@@ -74,44 +74,6 @@
       "title": "Mangi Lal Jat: Pioneering a New Era in Agricultural Research",
       "source": "Devdiscourse",
       "url": "https://www.devdiscourse.com/article/headlines/3352690-mangi-lal-jat-pioneering-a-new-era-in-agricultural-research"
-    }
-  ],
-  "papers": [
-    {
-      "year": 2012,
-      "title": "Productivity and Sustainability of the Rice–Wheat Cropping System in the Indo-Gangetic Plains of the Indian subcontinent",
-      "source": "Advances in Agronomy",
-      "url": "https://doi.org/10.1016/b978-0-12-394278-4.00006-4"
-    },
-    {
-      "year": 2014,
-      "title": "Seven years of conservation agriculture in a rice–wheat rotation of Eastern Gangetic Plains of South Asia: Yield trends and economic profitability",
-      "source": "Field Crops Research",
-      "url": "https://doi.org/10.1016/j.fcr.2014.04.015"
-    },
-    {
-      "year": 2022,
-      "title": "Biological nitrogen fixation and prospects for ecological intensification in cereal-based cropping systems",
-      "source": "Field Crops Research",
-      "url": "https://doi.org/10.1016/j.fcr.2022.108541"
-    },
-    {
-      "year": 2010,
-      "title": "Evaluation of alternative tillage and crop establishment methods in a rice–wheat rotation in North Western IGP",
-      "source": "Field Crops Research",
-      "url": "https://doi.org/10.1016/j.fcr.2010.01.003"
-    },
-    {
-      "year": 2013,
-      "title": "Optimizing intensive cereal-based cropping systems addressing current and future drivers of agricultural change in the northwestern Indo-Gangetic Plains of India",
-      "source": "Agriculture Ecosystems & Environment",
-      "url": "https://doi.org/10.1016/j.agee.2013.06.002"
-    },
-    {
-      "year": 2013,
-      "title": "Precision nutrient management in conservation agriculture based wheat production of Northwest India: Profitability, nutrient use efficiency and environmental footprint",
-      "source": "Field Crops Research",
-      "url": "https://doi.org/10.1016/j.fcr.2013.09.001"
     }
   ]
 }

@@ -5,27 +5,34 @@ const plain = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').re
 export function initMedia(content) {
   const root = document.querySelector('[data-media]');
   const grid = root.querySelector('[data-grid]');
+  if (!content) { root.querySelector('.media__bar')?.remove(); root.querySelector('[data-more]')?.remove(); return; }
+
+  let covers = 0;
+  const nodes = content.items.map((item) => makeCard(item, item.image ? 0 : covers++));
+  // The home page shows one row. Filters, search and the whole list are on media.html.
+  if (grid.dataset.limit) grid.append(...nodes.slice(0, Number(grid.dataset.limit)));
+  else listMedia(root, grid, content, nodes);
+}
+
+function listMedia(root, grid, { items, categories, pageSize }, nodes) {
   const filters = root.querySelector('[data-filters]');
   const search = root.querySelector('[data-search]');
   const more = root.querySelector('[data-more]');
   const none = root.querySelector('[data-none]');
   const status = root.querySelector('[data-media-status]');
-  if (!content) { root.querySelector('.media__bar').hidden = true; more.hidden = true; return; }
 
-  const { items, pageSize } = content;
   // Only categories that have entries get a button.
-  const categories = content.categories.filter((c) => items.some((item) => item.category === c.id));
-  let covers = 0;
-  const cards = items.map((item) => ({
+  const used = categories.filter((c) => items.some((item) => item.category === c.id));
+  const cards = items.map((item, i) => ({
     item,
-    node: makeCard(item, item.image ? 0 : covers++),
-    words: plain([item.title, item.text, item.source, item.tag, monthYear(item.date), categories.find((c) => c.id === item.category)?.label].join(' ')),
+    node: nodes[i],
+    words: plain([item.title, item.text, item.source, item.tag, monthYear(item.date), used.find((c) => c.id === item.category)?.label].join(' ')),
   }));
 
   let category = 'all';
   let shown = pageSize;
 
-  const buttons = [{ id: 'all', label: 'All' }, ...categories].map((c) => el('button', {
+  const buttons = [{ id: 'all', label: 'All' }, ...used].map((c) => el('button', {
     type: 'button', 'aria-pressed': String(c.id === 'all'), 'data-id': c.id, text: c.label,
     onclick: () => {
       if (category === c.id) return;

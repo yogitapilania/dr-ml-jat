@@ -1,14 +1,306 @@
 {
-  "contributions": [
-    { "figure": "15 million", "unit": "hectares", "title": "Precision land levelling", "text": "One of India’s early systematic research programmes, begun with his team in 2001–02. Laser levelling is now used on about 15 million hectares, with 20–40% water-saving potential." },
-    { "figure": "3 million", "unit": "hectares", "title": "Conservation agriculture", "text": "Two decades of research on zero tillage, residue retention and diversified rotations, contributing to adoption on about 3 million hectares in India." },
-    { "figure": "26 m to 4 m", "unit": "groundwater depth", "title": "Regenerative drylands", "text": "More than twenty community-led learning landscapes. The Bundelkhand programme he led won ICRISAT the UNDP–Mahatma Award for Biodiversity Conservation in 2023." }
+  "note": "'stack' is the moving stack of papers: put the newest first and keep 'subtitle' for the part of a title after a colon. 'papers' are his other most cited papers, most cited first (OpenAlex, 19 December 2026). The home page shows the first few, research.html all. 'contributions' marked 'featured' are on the home page without their 'points'. 'record' is his publication record: the home page shows the first four. Google Scholar numbers are of 19 December 2026.",
+  "stack": [
+    {
+      "tag": "Latest paper",
+      "title": "Soil organic carbon responses under conservation agriculture",
+      "subtitle": "A structure-enabled meta-analysis for sampling depth constraints",
+      "journal": "Soil and Tillage Research",
+      "issue": "Volume 268, online December 2026",
+      "authors": "S. Mukherjee, V. S. Meena, A. Roy and others, with M. L. Jat",
+      "text": "His newest paper, online since December 2026. It brings many studies together to show how soil organic carbon responds to conservation agriculture, with attention to the depth at which the soil is sampled.",
+      "url": "https://doi.org/10.1016/j.still.2026.107608"
+    },
+    {
+      "tag": "Most cited",
+      "title": "Limited potential of no-till agriculture for climate change mitigation",
+      "journal": "Nature Climate Change",
+      "issue": "Volume 4, 2014, pages 678–683",
+      "authors": "D. S. Powlson, C. M. Stirling, M. L. Jat, B. G. Gerard, C. A. Palm, P. A. Sanchez and K. G. Cassman",
+      "text": "His most cited paper. No-till improves soil quality and helps farming adapt to a changing climate. But the carbon it adds to the soil is relatively small, so its part in limiting climate change is often overstated.",
+      "url": "https://doi.org/10.1038/nclimate2292"
+    },
+    {
+      "tag": "Highly cited",
+      "title": "Productivity and sustainability of the rice–wheat cropping system in the Indo-Gangetic Plains of the Indian subcontinent",
+      "journal": "Advances in Agronomy",
+      "issue": "2012, pages 315–369",
+      "authors": "B. S. Chauhan, G. Mahajan, V. Sardana, J. Timsina and M. L. Jat",
+      "text": "Yield growth in this system has slowed. The review sets out ways forward: zero tillage in wheat, direct-seeded rice, better use of water and nutrients, and crop diversification.",
+      "url": "https://doi.org/10.1016/b978-0-12-394278-4.00006-4"
+    },
+    {
+      "tag": "Highly cited",
+      "title": "Burning issues of paddy residue management in north-west states of India",
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "issue": "Volume 81, 2018, pages 693–706",
+      "authors": "S. K. Lohan, H. S. Jat, A. K. Yadav, H. S. Sidhu, M. L. Jat and others",
+      "text": "Why farmers in Punjab and Haryana burn rice straw, what the alternatives cost and which policies could support them. Timely access to conservation agriculture machinery matters most.",
+      "url": "https://doi.org/10.1016/j.rser.2017.08.057"
+    },
+    {
+      "tag": "Highly cited",
+      "title": "Evaluation of precision land leveling and double zero-till systems in the rice–wheat rotation",
+      "subtitle": "Water use, productivity, profitability and soil physical properties",
+      "journal": "Soil and Tillage Research",
+      "issue": "Volume 105, 2009, pages 112–121",
+      "authors": "M. L. Jat, M. K. Gathala, J. K. Ladha, Y. S. Saharawat and others",
+      "text": "Led by Dr. Jat. In two years of field trials, precision levelling cut irrigation water by 12–14% in rice and 10–13% in wheat. Zero tillage in both crops used 12–20% less water, with almost equal productivity.",
+      "url": "https://doi.org/10.1016/j.still.2009.06.003"
+    }
   ],
-  "publications": [
-    { "year": 2019, "kind": "Book", "title": "Sustainable Management of Soil and Environment", "venue": "Springer, co-editor", "url": "https://link.springer.com/book/10.1007/978-981-13-8832-3" },
-    { "year": 2017, "kind": "Review", "title": "Burning issues of paddy residue management in north-west states of India", "venue": "Renewable and Sustainable Energy Reviews", "url": "https://doi.org/10.1016/j.rser.2017.08.057" },
-    { "year": 2015, "kind": "Article", "title": "Development and evaluation of the Turbo Happy Seeder for sowing wheat into heavy rice residues in NW India", "venue": "Field Crops Research", "url": "https://doi.org/10.1016/j.fcr.2015.07.025" },
-    { "year": 2014, "kind": "Article", "title": "Limited potential of no-till agriculture for climate change mitigation", "venue": "Nature Climate Change", "url": "https://doi.org/10.1038/nclimate2292" },
-    { "year": 2009, "kind": "Article", "title": "Evaluation of precision land leveling and double zero-till systems in the rice–wheat rotation", "venue": "Soil and Tillage Research", "url": "https://doi.org/10.1016/j.still.2009.06.003" }
+  "contributions": [
+    {
+      "figure": "15 million",
+      "unit": "hectares",
+      "title": "Precision land levelling",
+      "text": "One of India’s early systematic research programmes, begun with his team in 2001–02. Laser levelling is now used on about 15 million hectares, with 20–40% water-saving potential.",
+      "featured": true,
+      "points": [
+        "10–15% higher crop productivity, better use of nutrients and a smaller environmental footprint",
+        "More than 65,000 laser levelling units at work across India’s irrigated areas",
+        "Developed, tested, refined and standardised for many different situations",
+        "A rare engineering innovation in natural-resource management with impact at this scale, and a sound business model for smallholder farming"
+      ]
+    },
+    {
+      "figure": "3 million",
+      "unit": "hectares",
+      "title": "Conservation agriculture",
+      "text": "Two decades of research on zero tillage, residue retention and diversified rotations, contributing to adoption on about 3 million hectares in India.",
+      "featured": true,
+      "points": [
+        "Management packages for India’s major cropping systems and production ecologies",
+        "Evidence on yields, farm profit, water savings, nutrient use, soil health, greenhouse gases and climate risk",
+        "A place for conservation agriculture among public investment priorities"
+      ]
+    },
+    {
+      "figure": "₹1,150 crore",
+      "unit": "national scheme informed by this evidence",
+      "title": "An end to residue burning",
+      "text": "Research on sowing wheat straight into rice straw. Of ten ways to manage the straw, the Happy Seeder with the Super Straw Management System proved the most effective when public and private costs and benefits are counted.",
+      "points": [
+        "Evidence that contributed to a NAAS policy brief and to the Government of India’s special scheme to curb residue burning in north-west India",
+        "About 0.5 tonne more grain per hectare with straw mulch under zero tillage",
+        "Protection from heat late in the season, steadier soil temperature and better soil health",
+        "Higher water productivity, carbon sustainability and profit, with lower greenhouse-gas emissions"
+      ]
+    },
+    {
+      "figure": "15 years",
+      "unit": "of research",
+      "title": "Climate-smart agriculture",
+      "text": "Practices developed, adapted and targeted for different kinds of farms, so that farmers can adapt to climate risk and lower emissions at the same time.",
+      "points": [
+        "Evidence from climate-smart villages and other pilots, taken up in development and investment plans",
+        "Systematic estimates of how much Indian agriculture can cut greenhouse gases, and where it costs least",
+        "Evidence relevant to carbon credit programmes and to organisations in the carbon market"
+      ]
+    },
+    {
+      "figure": "26 m to 4 m",
+      "unit": "groundwater depth",
+      "title": "Regenerative drylands",
+      "text": "More than twenty community-led learning landscapes. The Bundelkhand programme he led won ICRISAT the UNDP–Mahatma Award for Biodiversity Conservation in 2023.",
+      "featured": true,
+      "points": [
+        "Landscapes of 100 to 28,000 hectares in several Indian states, run with communities and many partners",
+        "Farmers’ income tripled, cropping intensity doubled and the base flow of water systems up by 150%",
+        "35,000 hectares of degraded fallow land under sustainable intensification",
+        "More biodiversity, less land degradation, greenhouse gases moving towards carbon neutrality, and livelihoods that contributed to reverse migration",
+        "Valued as a strategy for drought planning in 12 states under the National Disaster Management Framework"
+      ]
+    },
+    {
+      "figure": "460",
+      "unit": "young researchers and professionals trained",
+      "title": "People and partnerships",
+      "text": "A new generation of researchers and development practitioners from 20 countries across Asia and Africa, trained in regenerative and climate-smart agriculture, precision farming and farming systems.",
+      "points": [
+        "15 international and 20 national advanced training courses",
+        "More than 100 research students and interns mentored, from Indian universities, ICAR institutes and universities abroad, among them UN University in Germany, Kyoto University in Japan, Wageningen University in the Netherlands and a university in Ireland",
+        "More than 50 memoranda of understanding with public, private, national and international partners",
+        "Research and delivery models shared with CGIAR centres, national research systems, universities, farmers’ organisations and private technology partners"
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "year": 2014,
+      "title": "Seven years of conservation agriculture in a rice–wheat rotation of Eastern Gangetic Plains of South Asia: Yield trends and economic profitability",
+      "venue": "Field Crops Research",
+      "url": "https://doi.org/10.1016/j.fcr.2014.04.015"
+    },
+    {
+      "year": 2022,
+      "title": "Biological nitrogen fixation and prospects for ecological intensification in cereal-based cropping systems",
+      "venue": "Field Crops Research",
+      "url": "https://doi.org/10.1016/j.fcr.2022.108541"
+    },
+    {
+      "year": 2020,
+      "title": "Conservation agriculture for sustainable intensification in South Asia",
+      "venue": "Nature Sustainability",
+      "url": "https://doi.org/10.1038/s41893-020-0500-2"
+    },
+    {
+      "year": 2010,
+      "title": "Evaluation of alternative tillage and crop establishment methods in a rice–wheat rotation in North Western IGP",
+      "venue": "Field Crops Research",
+      "url": "https://doi.org/10.1016/j.fcr.2010.01.003"
+    },
+    {
+      "year": 2013,
+      "title": "Optimizing intensive cereal-based cropping systems addressing current and future drivers of agricultural change in the northwestern Indo-Gangetic Plains of India",
+      "venue": "Agriculture Ecosystems & Environment",
+      "url": "https://doi.org/10.1016/j.agee.2013.06.002"
+    },
+    {
+      "year": 2013,
+      "title": "Precision nutrient management in conservation agriculture based wheat production of Northwest India: Profitability, nutrient use efficiency and environmental footprint",
+      "venue": "Field Crops Research",
+      "url": "https://doi.org/10.1016/j.fcr.2013.09.001"
+    },
+    {
+      "year": 2017,
+      "title": "Assessing soil properties and nutrient availability under conservation agriculture practices in a reclaimed sodic soil in cereal-based systems of North-West India",
+      "venue": "Archives of Agronomy and Soil Science",
+      "url": "https://doi.org/10.1080/03650340.2017.1359415"
+    },
+    {
+      "year": 2016,
+      "title": "Climate Change and Agriculture: Adaptation Strategies and Mitigation Opportunities for Food Security in South Asia and Latin America",
+      "venue": "Advances in Agronomy",
+      "url": "https://doi.org/10.1016/bs.agron.2015.12.005"
+    },
+    {
+      "year": 2010,
+      "title": "Rice-maize systems of South Asia: current status, future prospects and research priorities for nutrient management",
+      "venue": "Plant and Soil",
+      "url": "https://doi.org/10.1007/s11104-010-0418-y"
+    },
+    {
+      "year": 2016,
+      "title": "Long term effect of conservation agriculture in maize rotations on total organic carbon, physical and biological properties of a sandy loam soil in north-western Indo-Gangetic Plains",
+      "venue": "Soil and Tillage Research",
+      "url": "https://doi.org/10.1016/j.still.2016.04.001"
+    },
+    {
+      "year": 2013,
+      "title": "Double no-till and permanent raised beds in maize–wheat rotation of north-western Indo-Gangetic plains of India: Effects on crop yields, water productivity, profitability and soil physical properties",
+      "venue": "Field Crops Research",
+      "url": "https://doi.org/10.1016/j.fcr.2013.04.024"
+    },
+    {
+      "year": 2018,
+      "title": "Adoption of multiple climate-smart agricultural practices in the Gangetic plains of Bihar, India",
+      "venue": "International Journal of Climate Change Strategies and Management",
+      "url": "https://doi.org/10.1108/ijccsm-02-2017-0025"
+    },
+    {
+      "year": 2017,
+      "title": "Changes in soil biology under conservation agriculture based sustainable intensification of cereal systems in Indo-Gangetic Plains",
+      "venue": "Geoderma",
+      "url": "https://doi.org/10.1016/j.geoderma.2017.10.041"
+    },
+    {
+      "year": 2015,
+      "title": "Development and evaluation of the Turbo Happy Seeder for sowing wheat into heavy rice residues in NW India",
+      "venue": "Field Crops Research",
+      "url": "https://doi.org/10.1016/j.fcr.2015.07.025"
+    },
+    {
+      "year": 2021,
+      "title": "Conservation Agriculture Effects on Soil Water Holding Capacity and Water-Saving Varied with Management Practices and Agroecological Conditions: A Review",
+      "venue": "Agronomy",
+      "url": "https://doi.org/10.3390/agronomy11091681"
+    },
+    {
+      "year": 2015,
+      "title": "Climate change adaptation, greenhouse gas mitigation and economic profitability of conservation agriculture: Some examples from cereal systems of Indo-Gangetic Plains",
+      "venue": "Journal of Integrative Agriculture",
+      "url": "https://doi.org/10.1016/s2095-3119(15)61093-0"
+    },
+    {
+      "year": 2017,
+      "title": "A global analysis of alternative tillage and crop establishment practices for economically and environmentally efficient rice production",
+      "venue": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-017-09742-9"
+    },
+    {
+      "year": 2015,
+      "title": "Soil physical properties, yield trends and economics after five years of conservation agriculture based rice-maize system in north-western India",
+      "venue": "Soil and Tillage Research",
+      "url": "https://doi.org/10.1016/j.still.2015.08.001"
+    },
+    {
+      "year": 2017,
+      "title": "Climate smart agriculture, farm household typologies and food security: An ex-ante assessment from Eastern India",
+      "venue": "Agricultural Systems",
+      "url": "https://doi.org/10.1016/j.agsy.2017.09.007"
+    },
+    {
+      "year": 2012,
+      "title": "Effect of different tillage and seeding methods on energy use efficiency and productivity of wheat in the Indo-Gangetic Plains",
+      "venue": "Field Crops Research",
+      "url": "https://doi.org/10.1016/j.fcr.2012.11.013"
+    }
+  ],
+  "book": {
+    "year": 2019,
+    "title": "Sustainable Management of Soil and Environment",
+    "venue": "Book, Springer, co-editor",
+    "url": "https://link.springer.com/book/10.1007/978-981-13-8832-3"
+  },
+  "record": [
+    [
+      "More than 480",
+      "publications in all"
+    ],
+    [
+      "184",
+      "peer-reviewed articles in impact-factor journals"
+    ],
+    [
+      "31,150",
+      "citations, Google Scholar"
+    ],
+    [
+      "94",
+      "h-index, Google Scholar"
+    ],
+    [
+      "37",
+      "other peer-reviewed journal articles"
+    ],
+    [
+      "54",
+      "books, manuals and book chapters"
+    ],
+    [
+      "About 200",
+      "conference and symposium abstracts"
+    ],
+    [
+      "8",
+      "policy briefs"
+    ],
+    [
+      "300",
+      "i10-index, Google Scholar"
+    ],
+    [
+      "70",
+      "h-index, Scopus"
+    ],
+    [
+      "61",
+      "h-index, Web of Science"
+    ],
+    [
+      "1,016",
+      "total impact factor"
+    ]
   ]
 }

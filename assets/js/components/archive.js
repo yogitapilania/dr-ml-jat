@@ -1,47 +1,26 @@
-import { el, onResize, onSwipe, pad } from './util.js';
-
-const GAP = 14;
+import { el, onSwipe, pad } from './util.js';
 
 export function initArchive(content) {
-  const root = document.querySelector('[data-archive]');
-  const photos = content?.photos ?? [];
+  const root = document.querySelector('#archive');
+  const grid = root.querySelector('[data-shots]');
+  const limit = Number(grid.dataset.limit) || undefined;
+  const photos = (content?.photos ?? []).slice(0, limit);
   if (!photos.length) { root.remove(); return; }
-  const track = root.querySelector('[data-track]');
-  const counts = root.querySelectorAll('[data-count]');
-  const fill = root.querySelector('[data-fill]');
-  const prev = root.querySelector('[data-prev]');
-  const next = root.querySelector('[data-next]');
-
-  const shots = photos.map((photo, i) => el('button', {
-    class: 'shot', type: 'button', 'aria-label': `Open photograph ${i + 1}: ${photo.caption}`, onclick: () => viewer.open(i),
-  },
-  el('img', { src: photo.src, alt: photo.alt, width: photo.w, height: photo.h, loading: 'lazy', decoding: 'async', vars: { '--focus': photo.focus } }),
-  el('span', { class: 'shot__corner' }),
-  el('span', { class: 'shot__num', text: pad(i + 1) })));
-  track.append(...shots);
-
-  let current = 0;
-  const visible = () => (innerWidth <= 767 ? 1 : 3);
-  const last = () => Math.max(0, photos.length - visible());
-  const go = (index) => {
-    current = Math.max(0, Math.min(last(), index));
-    track.style.transform = `translateX(-${current * (shots[0].getBoundingClientRect().width + GAP)}px)`;
-    counts.forEach((count) => { count.textContent = `${pad(current + 1)} / ${pad(last() + 1)}`; });
-    fill.style.transform = `scaleX(${last() ? current / last() : 0})`;
-    prev.disabled = current === 0;
-    next.disabled = current === last();
-    shots.forEach((shot, i) => { shot.inert = i < current || i >= current + visible(); });
-  };
-  prev.addEventListener('click', () => go(current - 1));
-  next.addEventListener('click', () => go(current + 1));
-  onSwipe(track, (step) => go(current + step));
-  onResize(() => go(current));
-  go(0);
 
   const viewer = makeViewer(root, photos);
+  // The home page crops to tall frames. archive.html shows each photograph whole, with its caption.
+  grid.classList.toggle('shots--whole', !limit);
+  grid.append(...photos.map((photo, i) => el('button', {
+    class: 'shot', type: 'button', 'aria-label': `Open photograph ${i + 1}: ${photo.caption}`, onclick: () => viewer.open(i),
+    vars: { '--ratio': String(photo.w / photo.h) },
+  },
+  el('span', { class: 'shot__frame' },
+    el('img', { src: photo.src, alt: photo.alt, width: photo.w, height: photo.h, loading: 'lazy', decoding: 'async', vars: { '--focus': photo.focus } }),
+    el('span', { class: 'shot__corner' })),
+  !limit && el('span', { class: 'shot__cap', text: photo.caption }))));
 }
 
-// The carousel crops photographs to a tall frame. Opening one shows it whole, with its caption.
+// Opening a photograph shows it whole and large.
 function makeViewer(root, photos) {
   const dialog = root.querySelector('[data-viewer]');
   const image = dialog.querySelector('[data-viewer-img]');

@@ -1,0 +1,170 @@
+{
+  "note": "Newest first. The home page shows the ones marked 'featured', awards.html all. An entry without a year goes to the end.",
+  "items": [
+    {
+      "year": 2026,
+      "title": "International Agronomy Award",
+      "org": "American Society of Agronomy – Crop Science Society of America – Soil Science Society of America",
+      "url": "https://www.sciencesocieties.org/publications/csa-news/2026/august/2026-award-and-fellows",
+      "featured": true
+    },
+    {
+      "year": 2026,
+      "title": "President, National Academy of Agricultural Sciences",
+      "org": "NAAS, New Delhi",
+      "text": "Took office on 1 January 2026.",
+      "url": "https://naas.org.in/News/NN26012026.pdf",
+      "featured": true
+    },
+    {
+      "year": 2026,
+      "title": "Doctor of Science (Honoris Causa)",
+      "org": "Odisha University of Agriculture and Technology, Bhubaneswar",
+      "featured": true
+    },
+    {
+      "year": 2026,
+      "title": "Excellence in Agronomy Award",
+      "org": "Indian Society of Agronomy"
+    },
+    {
+      "year": 2026,
+      "title": "Rao Siha Award – Marwar Ratna",
+      "org": "Marwar",
+      "text": "The highest civilian award of Marwar, for outstanding contributions to society, the nation and public welfare."
+    },
+    {
+      "year": 2025,
+      "title": "Doctor of Science (Honoris Causa)",
+      "org": "ICAR-Indian Veterinary Research Institute, Izatnagar",
+      "text": "Conferred by the President of India, Smt. Droupadi Murmu, at the institute’s 11th convocation.",
+      "url": "https://agrospectrumindia.com/news/18/32131/president-murmu-confers-honoris-causa-on-dr-mangi-lal-jat-at-icar-ivri-convocation.html",
+      "featured": true
+    },
+    {
+      "year": 2024,
+      "title": "ICRISAT Award",
+      "org": "ICRISAT",
+      "text": "For science excellence and partnerships."
+    },
+    {
+      "year": 2023,
+      "title": "UNDP–Mahatma Award for Biodiversity Conservation",
+      "org": "Conferred on ICRISAT",
+      "text": "For the programme he led on regenerative landscapes in vulnerable areas of Bundelkhand.",
+      "url": "https://agrospectrumindia.com/news/18/29617/icrisat-wins-undp-mahatma-award-2023-for-agroforestry-measures-in-bundelkhand.html",
+      "featured": true
+    },
+    {
+      "year": 2022,
+      "title": "ICRISAT Award",
+      "org": "ICRISAT",
+      "text": "For science excellence and partnerships."
+    },
+    {
+      "year": 2020,
+      "title": "CIMMYT Recognition Award",
+      "org": "International Maize and Wheat Improvement Center (CIMMYT)",
+      "text": "For significant contributions towards impact-oriented research on sustainable intensification in smallholder systems."
+    },
+    {
+      "year": 2018,
+      "title": "Rafi Ahmed Kidwai Award",
+      "org": "Indian Council of Agricultural Research",
+      "text": "ICAR’s highest national award for outstanding agricultural research.",
+      "featured": true
+    },
+    {
+      "year": 2017,
+      "title": "FAI Golden Jubilee Award for Excellence",
+      "org": "The Fertiliser Association of India",
+      "text": "For outstanding research contribution in efficient nutrient management."
+    },
+    {
+      "year": 2016,
+      "title": "Fellow, National Academy of Agricultural Sciences",
+      "org": "NAAS, New Delhi",
+      "url": "https://naas.org.in/detail.php?id=190"
+    },
+    {
+      "year": 2016,
+      "title": "Dhiru Morarji Memorial Award",
+      "org": "The Fertiliser Association of India",
+      "text": "Received for the second time."
+    },
+    {
+      "year": 2015,
+      "title": "Gold Medal",
+      "org": "Indian Society of Agronomy"
+    },
+    {
+      "year": 2015,
+      "title": "Prof. Mahatim Singh Memorial Award",
+      "org": "Society for Advancement of Wheat Research, ICAR-IIWBR, Karnal"
+    },
+    {
+      "year": 2014,
+      "title": "Recognition Award",
+      "org": "International Plant Nutrition Institute (IPNI), USA"
+    },
+    {
+      "year": 2014,
+      "title": "Award of Honour by the Chief Minister of Punjab",
+      "org": "Government of Punjab",
+      "text": "For outstanding contribution to agricultural development in Punjab, presented during the Agriculture Summit, Mohali, February 2014."
+    },
+    {
+      "year": 2014,
+      "title": "Plaque of Appreciation",
+      "org": "APAARI – CIMMYT – FAO – DoA, Thailand"
+    },
+    {
+      "year": 2012,
+      "title": "IPNI–FAI Award",
+      "org": "International Plant Nutrition Institute & The Fertiliser Association of India",
+      "text": "For best research on management and balanced use of inputs in achieving maximum yield."
+    },
+    {
+      "year": 2010,
+      "title": "Fellow, Indian Society of Agronomy",
+      "org": "Indian Society of Agronomy, New Delhi"
+    },
+    {
+      "year": 2008,
+      "title": "Associate, National Academy of Agricultural Sciences",
+      "org": "NAAS, New Delhi",
+      "url": "https://naas.org.in/detail.php?id=190"
+    },
+    {
+      "year": 2006,
+      "title": "Young Soil Conservationist Award",
+      "org": "Indian Association of Soil & Water Conservationists, Dehradun"
+    },
+    {
+      "year": 2004,
+      "title": "P. S. Deshmukh Young Agronomist Award",
+      "org": "Indian Society of Agronomy"
+    },
+    {
+      "year": 2003,
+      "title": "Dhiru Morarji Memorial Award",
+      "org": "The Fertiliser Association of India"
+    },
+    {
+      "year": null,
+      "title": "Award of Honour",
+      "org": "Indo-US Science and Technology Forum, Colorado State University and Punjab Agricultural University",
+      "text": "For contribution in precision agriculture technologies."
+    },
+    {
+      "year": null,
+      "title": "Gold Medal",
+      "org": "Farming Systems Research & Development Association, ICAR-IIFSR"
+    },
+    {
+      "year": null,
+      "title": "Certificate of Appreciation",
+      "org": "Government of Cambodia"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 export const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 export async function loadContent(name) {
-  const response = await fetch(new URL(`../../../content/${name}.json`, import.meta.url), { cache: 'no-cache' });
+  const response = await fetch(new URL(`../../../content/${name}.json`, import.meta.url));
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   return response.json();
 }
@@ -19,6 +19,12 @@ export function el(tag, options = {}, ...children) {
   }
   node.append(...children.filter(Boolean));
   return node;
+}
+
+// '2.20 crore' or 'Over 30' with the number large and the words small.
+export function figure(value, className) {
+  return el('p', { class: className }, ...String(value).split(/(₹?\d[\d.,]*%?)/).filter(Boolean)
+    .map((part) => (/\d/.test(part) ? part : el('small', { text: part }))));
 }
 
 export function icon(name, size = 13) {

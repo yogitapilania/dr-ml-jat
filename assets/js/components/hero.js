@@ -9,7 +9,8 @@ const SWIPE = 50;        // pixels to move before a swipe counts
 export function initHero(content) {
   const hero = document.querySelector('[data-hero]');
   const view = hero.querySelector('[data-hero-track]');
-  const dots = hero.querySelector('[data-hero-dots]');
+  const prev = hero.querySelector('[data-hero-prev]');
+  const next = hero.querySelector('[data-hero-next]');
   if (!content?.slides?.length) return;
 
   content.slides.forEach((slide) => view.append(makeSlide(slide)));
@@ -21,21 +22,15 @@ export function initHero(content) {
   let stopped = reducedMotion;
   let paused = false;
 
-  const buttons = slides.map((_, i) => el('button', {
-    type: 'button', 'aria-label': `Show slide ${i + 1} of ${total}`, onclick: () => { stop(); show(i); },
-  }));
-  dots.append(...buttons);
-
   // A slide appears only when its photograph is ready, so it never fades in empty.
   const ready = (slide) => Promise.race([
     slide.querySelector('.slide__photo').decode().catch(() => {}),
     new Promise((done) => { setTimeout(done, PATIENCE); }),
   ]);
-  const show = async (next) => {
+  const show = async (index) => {
     clearTimeout(timer);
-    current = (next + total) % total;
+    current = (index + total) % total;
     const wanted = current;
-    mark();
     await ready(slides[wanted]);
     if (wanted !== current) return; // another slide was chosen meanwhile
     slides.forEach((slide, i) => {
@@ -44,16 +39,18 @@ export function initHero(content) {
     });
     schedule();
   };
-  const mark = () => {
-    buttons.forEach((button, i) => (i === current ? button.setAttribute('aria-current', 'true') : button.removeAttribute('aria-current')));
-  };
   const schedule = () => {
     clearTimeout(timer);
     if (stopped || paused || document.hidden) return;
     timer = setTimeout(() => show(current + 1), (current === 0 ? WAIT_FIRST : WAIT) + FADE);
   };
+  const step = (by) => () => { stop(); show(current + by); };
   const stop = () => { stopped = true; clearTimeout(timer); };
   const pause = (value) => () => { paused = value; schedule(); };
+
+  prev.addEventListener('click', step(-1));
+  next.addEventListener('click', step(1));
+  prev.hidden = next.hidden = total < 2;
 
   hero.addEventListener('mouseenter', pause(true));
   hero.addEventListener('mouseleave', pause(false));
@@ -80,12 +77,15 @@ export function initHero(content) {
 }
 
 function makeSlide(slide) {
+  const photo = {
+    src: slide.image, srcset: `${slide.small} 900w, ${slide.image} ${slide.width}w`, sizes: '(max-width: 767px) 1400px, 100vw',
+    width: slide.width, height: slide.height, decoding: 'async', fetchpriority: 'low',
+    vars: { '--focus': slide.focus, '--focus-tablet': slide.focusTablet || slide.focus, '--focus-phone': slide.focusPhone || slide.focus },
+  };
   return el('div', { class: 'slide' },
-    el('img', {
-      class: 'slide__photo', src: slide.image, srcset: `${slide.small} 900w, ${slide.image} ${slide.width}w`, sizes: '(max-width: 767px) 1400px, 100vw',
-      width: slide.width, height: slide.height, alt: slide.alt, decoding: 'async', fetchpriority: 'low',
-      vars: { '--focus': slide.focus, '--focus-tablet': slide.focusTablet || slide.focus, '--focus-phone': slide.focusPhone || slide.focus },
-    }),
+    el('img', { class: 'slide__photo', alt: slide.alt, ...photo }),
+    // What shows through the glass header: the same photograph, turned over at its top edge
+    el('img', { class: 'slide__photo slide__photo--under', alt: '', 'aria-hidden': 'true', ...photo }),
     el('div', { class: 'slide__in' },
       el('h2', { class: 'slide__title', text: slide.title }),
       el('a', { class: 'btn-hero', href: slide.url, target: '_blank', rel: 'noopener', 'aria-label': slide.label, text: slide.cta })));
