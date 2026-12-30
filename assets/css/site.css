@@ -732,9 +732,9 @@ body:not([data-page="home"]) main > section:first-child > div { padding-top: 0; 
   .footer__base p:first-child { order: 2; }
 }
 
-/* Upright phone: the photograph on top, the words below it on a tone taken from its shade */
+/* Upright phone: the photograph on top, the words below it on the site's navy */
 @media (max-width: 767px) and (min-height: 521px) {
-  .slide { --tone: 38, 53, 40; display: flex; flex-direction: column; height: auto; min-height: min(100svh, 800px); padding-top: var(--header); background: rgb(var(--tone)); }
+  .slide { --tone: 13, 23, 41; display: flex; flex-direction: column; height: auto; min-height: min(100svh, 800px); padding-top: var(--header); background: rgb(var(--tone)); }
   .slide::after { display: none; }
   .slide__photo { position: relative; flex: 1 1 auto; height: 0; min-height: clamp(280px, 42svh, 390px); object-position: var(--focus-phone); }
   .slide__photo--under { position: absolute; top: var(--header); bottom: auto; min-height: 0; height: var(--header); transform: scaleY(-1); }
