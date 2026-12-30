@@ -120,12 +120,34 @@
   ],
   "roles": [
     {
-      "title": "Governing boards",
+      "title": "Presidencies and boards",
       "items": [
         { "role": "President", "org": "National Academy of Agricultural Sciences, New Delhi", "when": "Since January 2026" },
+        { "role": "President", "org": "Indian Society of Agronomy", "when": "2026–27" },
+        { "role": "President", "org": "Indian Society of Agricultural Statistics", "when": "2026" },
         { "role": "Vice Chair, Governing Board", "org": "International Crops Research Institute for the Semi-Arid Tropics (ICRISAT), Hyderabad" },
-        { "role": "Member, System Council", "org": "CGIAR, Montpellier, France" },
-        { "role": "Member, Governing Board", "org": "International Potato Center (CIP), Peru" }
+        { "role": "Vice Chair, Executive Committee", "org": "Borlaug Institute for South Asia (BISA), CIMMYT" },
+        { "role": "Member, System Council", "org": "CGIAR, Montpellier, France; representing India" },
+        { "role": "Chairperson, Food and Agriculture Division Council (FADC)", "org": "Bureau of Indian Standards" }
+      ]
+    },
+    {
+      "title": "Current committees",
+      "items": [
+        { "role": "Search-cum-Selection Committee", "org": "Indian Council of Medical Research (ICMR)" },
+        { "role": "National Award Committee", "org": "Animal Husbandry and Dairying" },
+        { "role": "Working Group on Research Institution Affiliation", "org": "Affiliation of Government Research Institutions (GRIs) with Universities. Ministry of Higher Education, Government of India" },
+        { "role": "Selection Committee, PGSC Awards", "org": "Plant Genome Saviour Community awards, Protection of Plant Varieties and Farmers’ Rights Authority (PPVFRA)", "when": "2023–24 and 2024–25" },
+        { "role": "Apex Committee, DAHD and DARE/ICAR", "org": "Under the MoU between the Department of Animal Husbandry and Dairying (DAHD) and DARE/ICAR" },
+        { "role": "Steering Committee, BIKAS", "org": "Bharat Krishi Intelligence and Preparedness Systems: an automated climate intelligence and preparedness system, with block-level climate risk assessment and agricultural contingency plans" },
+        { "role": "Research Co-ordination Committee (RCC)", "org": "Central Silk Board, Ministry of Textiles" },
+        { "role": "Preparatory Committee, 9th ASEAN–AIMMAF", "org": "Coordination and preparation of the meeting", "when": "2026" },
+        { "role": "Empowered Committee", "org": "ICAR–National Agricultural Science Fund" },
+        { "role": "Task Force on Producers and Exporters", "org": "Ministry of Agriculture and Farmers Welfare, to address the issues faced by producers and exporters" },
+        { "role": "Technology and Knowledge Management", "org": "National Level Steering Committee and State Level Committee" },
+        { "role": "Krishi Roadmap, Madhya Pradesh", "org": "National Level Steering Committee for monitoring, coordination and implementation (4 districts)" },
+        { "role": "Global South NARS Leaders’ Conclave", "org": "Advisory Committee", "when": "2027" },
+        { "role": "Empowered Group on Fertilizer and Agriculture Inputs", "org": "To monitor and assess the impact of the West Asia situation and take necessary remedial measures. Government of India" }
       ]
     },
     {
@@ -134,27 +156,12 @@
         { "role": "National Advisory Committee on Climate Smart Agriculture", "org": "Member. Department of Science & Technology, Government of India" },
         { "role": "Task Force on Climate Change and Sustainable Agriculture", "org": "Member. Federation of Indian Chambers of Commerce and Industry (FICCI), New Delhi" },
         { "role": "Advisory Committee of Agricultural Sciences", "org": "Member. The Fertiliser Association of India, New Delhi", "when": "Since 2014" },
-        { "role": "Advisory Panel on Agricultural Sciences", "org": "Member. G. B. Pant University of Agriculture & Technology, Pantnagar" },
-        { "role": "2nd Green Revolution Task Force", "org": "Member. Indian Council of Agricultural Research" }
+        { "role": "Advisory Panel on Agricultural Sciences", "org": "Member. G. B. Pant University of Agriculture & Technology, Pantnagar" }
       ]
     },
     {
-      "title": "ICAR institutes",
+      "title": "International missions",
       "items": [
-        { "role": "Research Advisory Committee", "org": "Member. ICAR-Indian Institute of Wheat and Barley Research", "when": "2023–25" },
-        { "role": "Research Advisory Committee", "org": "Member. ICAR-Indian Institute of Maize Research", "when": "2023–25" },
-        { "role": "Project Advisory and Monitoring Committee", "org": "Member. ICAR-All India Coordinated Research Project on Wheat and Barley", "when": "2023–25" },
-        { "role": "Quinquennial Review Team", "org": "Member. ICAR-Directorate of Rapeseed and Mustard Research", "when": "2015–17" },
-        { "role": "Research Advisory Committee", "org": "Member. ICAR-Directorate of Rapeseed and Mustard Research", "when": "2014–16" }
-      ]
-    },
-    {
-      "title": "World congresses and missions",
-      "items": [
-        { "role": "8th World Congress on Conservation Agriculture", "org": "Member, Science and Technical Program Committee. Bern, Switzerland", "when": "2021" },
-        { "role": "7th World Congress on Conservation Agriculture", "org": "Member, Science and Technical Program Committee. Rosario, Argentina", "when": "2017" },
-        { "role": "World Congress on Conservation Agriculture", "org": "Member, Scientific and Technical Committee" },
-        { "role": "12th Asian Maize Conference and Expert Consultation", "org": "Member, Technical Committee. Bangkok, Thailand, 31 October – 2 November; organised by APAARI, CIMMYT, FAO and DoA" },
         { "role": "FAO mission to Bhutan", "org": "Developed the Action Plan on Conservation Agriculture for Bhutan, submitted to FAO and the Government of Bhutan", "when": "2009" }
       ]
     }
