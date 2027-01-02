@@ -25,5 +25,5 @@ export function initAbout(content) {
       el('div', { class: 'honour' },
         el('h3', { class: 'honour__title', text: item.degree }),
         el('p', { class: 'honour__org', text: item.org }),
-        el('p', { class: 'honour__text', text: item.text })))));
+        item.text && el('p', { class: 'honour__text', text: item.text })))));
 }

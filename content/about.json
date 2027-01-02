@@ -2,12 +2,8 @@
   "note": "The lists on about.html. The biography itself is in index.html.",
   "areas": [
     "Conservation agriculture and sustainable intensification of cereal-based systems",
-    "Precision land levelling, water productivity and efficient nutrient management",
-    "Crop residue management and science-based ways to reduce residue burning",
-    "Climate-smart agriculture, low-carbon villages and climate contingency planning",
-    "Regenerative landscapes for dryland resilience, biodiversity and secure livelihoods",
-    "Natural-resource intelligence, soil health and land-use planning",
-    "Agricultural education, human capital and capacity building",
+    "Climate-smart agriculture and crop residue management",
+    "Regenerative landscapes and natural-resource intelligence, soil health and land-use planning",
     "Technology transfer, commercialisation, agri-startups and global partnerships"
   ],
   "career": [
@@ -49,8 +45,8 @@
     }
   ],
   "education": [
-    { "year": 1999, "degree": "PhD, Agronomy", "org": "ICAR-Indian Agricultural Research Institute, New Delhi", "text": "First division (3.61/4.00)" },
-    { "year": 1996, "degree": "MSc (Ag), Agronomy", "org": "Rajasthan Agricultural University, Bikaner", "text": "First division (3.80/4.00)" },
-    { "year": 1993, "degree": "BSc (Ag) Hons, Agriculture", "org": "SKN College of Agriculture, Jobner, Jaipur, Rajasthan (Rajasthan Agricultural University, Bikaner)", "text": "First division (66.24%)" }
+    { "year": 1999, "degree": "PhD, Agronomy", "org": "ICAR-Indian Agricultural Research Institute, New Delhi" },
+    { "year": 1996, "degree": "MSc (Ag), Agronomy", "org": "Rajasthan Agricultural University, Bikaner" },
+    { "year": 1993, "degree": "BSc (Ag) Hons, Agriculture", "org": "SKN College of Agriculture, Jobner, Jaipur, Rajasthan (Rajasthan Agricultural University, Bikaner)" }
   ]
 }
